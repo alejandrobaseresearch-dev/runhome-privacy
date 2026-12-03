@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>RunHome Privacy Policy</title>
+<style>:root{--bg:#ffffff;--fg:#1c1c1e;--muted:#5a5a60;--rule:#e2e2e6;--accent:#1d1ddd;}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#111114;--fg:#ececf0;--muted:#a8a8b0;--rule:#2c2c32;--accent:#77b1f0;}}
+:root[data-theme="dark"]{--bg:#111114;--fg:#ececf0;--muted:#a8a8b0;--rule:#2c2c32;--accent:#77b1f0;}
+:root{color-scheme:light dark;}
+*{box-sizing:border-box;}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;}
+main{max-width:44rem;margin:0 auto;padding:32px 16px 64px;overflow-wrap:break-word;}
+h1{font-size:1.9rem;line-height:1.2;margin:0 0 .5rem;letter-spacing:-.01em;}
+h2{font-size:1.25rem;line-height:1.3;margin:2.2rem 0 .6rem;padding-top:1.2rem;border-top:1px solid var(--rule);}
+p{margin:0 0 1rem;}
+ul{margin:0 0 1rem;padding-left:1.25rem;}
+li{margin:0 0 .6rem;}
+li::marker{color:var(--accent);}
+strong{font-weight:650;}
+main>p:first-of-type{color:var(--muted);}</style>
+</head>
+<body>
+<main>
+<h1>RunHome Privacy Policy</h1>
+<p><strong>Effective 2 December 2026.</strong></p>
+<p>This policy explains what the RunHome iPhone app keeps on your phone, what it sends off your phone, who processes it, how long it is kept and how to have it deleted. RunHome is made by Base Research Co ("RunHome", "we", "us"), which is responsible for the personal data described here. Contact: ops@baseresearch.co. Send every privacy question or request, including requests to see or delete your data, to that address.</p>
+<h2>The short version</h2>
+<ul>
+<li>Standard room scans, damage reports, measurements and floor plans stay on your phone. The exception is a scan you choose to send for cloud refinement.</li>
+<li>Data leaves your phone only for: cloud refine and Standard Scan v2 cloud refinement (you turn them on for each scan); Enhanced, Gaussian Splatting and Combined scans (you agree before the first one); crash and performance reports; the registration of this install for cloud features; AI damage triage if you enter your own API key; and team-only tools.</li>
+<li>When you send a scan for cloud refinement, an AI model from a third-party AI provider sees the photos from that scan. Standard Scan v2 sends the photos whole, without blurring.</li>
+<li>RunHome has no accounts. The cloud features know this installation of the app only by a random install ID.</li>
+<li>We do not sell your data, show ads, track you across apps or websites, or use third-party analytics or advertising SDKs.</li>
+<li>We do not use your rooms to train AI models.</li>
+</ul>
+<h2>What stays on your phone</h2>
+<p>Standard scans (the camera images, the 3D model and its list of walls, openings and objects), room names, damage reports with their photos and videos, measurements, quotes and settings are stored only in the app on your phone, unless you use one of the features below. They are included in your device backups like other app data, and the app's files can be seen in the Files app and in Finder when the phone is connected to a computer. Deleting a room deletes it from the phone.</p>
+<p>The app asks for the camera to scan rooms, and for the microphone only to record sound with the videos you add to a damage report. It may ask for location while you scan, only to read the compass so the floor plan can show north. It reads the compass direction, not your position, and does not store or send your location.</p>
+<h2>Cloud refine (optional, per scan)</h2>
+<p>Cloud refine works with Standard scans on installs the RunHome team has enabled. When you turn on "Refine in the cloud" for a scan, after agreeing to the cloud refine explanation:</p>
+<ul>
+<li><strong>What is sent:</strong> up to 80 photos taken during the scan with their depth data, the camera position, lens details and exposure of each photo, the room's 3D model and its list of walls, openings and objects, the room name, the app version, the device model and system version, a record of your consent and the random install ID described below. The app removes the photos' embedded metadata (such as EXIF) before upload.</li>
+<li><strong>What the AI provider receives:</strong> the photos, depth data, camera details, the 3D model and its list of elements, and the app version. It does not receive the room name, the device model or system version, or the install ID.</li>
+<li><strong>Who processes it:</strong> we store the upload and run the job on Amazon Web Services (AWS) in the United States. An AI model from Anthropic (Claude) or OpenAI processes the photos and the model through its API to correct shapes and colours. Under their API terms they do not train their models on this data. Each provider keeps API data for a limited time under its own terms: content its safety systems flag may be kept longer (Anthropic up to 2 years), and OpenAI may keep requests up to 30 days to monitor abuse. Our team can access a job's files while they are kept, and looks at them only when needed to run that job or fix a problem with it, for example when it fails or you report a problem. We do not use them for any other purpose.</li>
+<li><strong>How long:</strong> uploaded photos and working files are deleted at the latest 30 days after the job ends, and within 45 days if a job never finishes. A list of the changes made, without photos, is kept up to 90 days so the model can be rebuilt without the AI. The refined model and its change log are downloaded to your phone and stay there until you delete the room. The job record is described under "How long we keep data".</li>
+<li><strong>Ratings and privacy reports:</strong> if you rate a refined model, we keep the rating and any note you add with the job record. "Report a Privacy Problem" deletes that job's cloud data at once.</li>
+<li><strong>Deletion:</strong> deleting the room deletes its cloud copy. Settings → Cloud Refine lets you delete one job or all your cloud data. After a deletion we keep a short job record (job and install IDs, a random home-scan ID, dates, status, scan type, the AI provider and model used, cost, any rating without its note, and whether a privacy report was made) for 35 days, and service logs for 30 days. Logs cannot be deleted one entry at a time.</li>
+</ul>
+<h2>Standard Scan v2 cloud refinement (TestFlight beta, optional, per scan)</h2>
+<p>Standard Scan v2 is an experimental scan type offered only in TestFlight beta builds, on iPhones with a LiDAR sensor. In TestFlight builds its cloud refinement is open to every install, within daily limits. It is separate from cloud refine above, with its own explanation that you agree to in the app. When you turn on "Refine in the cloud (v2)" for a scan:</p>
+<ul>
+<li><strong>Photos are sent whole:</strong> every photo the app keeps during the scan is uploaded, at the quality it was taken, with its depth data. Nothing in them is blurred, cropped or masked, so people, documents, screens and anything else in view are included. The app removes the photos' embedded metadata (such as EXIF) before upload.</li>
+<li><strong>What else is uploaded to RunHome:</strong> a 3D mesh of the room from the LiDAR sensor; a map of which parts of the room the camera covered; for each photo, the camera's position and direction, lens details, exposure time and adjustment, when it was taken and the phone's temperature state; the camera's ISO, white balance and brightness settings, and the light level and colour temperature the phone estimated; the room's 3D model and its list of walls, openings and objects; the room name, the app version, the device model and system version; a record of your consent (which version of the explanation you agreed to, and when); and the random install ID described below.</li>
+<li><strong>What the AI provider receives:</strong> the explanation in the app names Anthropic (Claude) or OpenAI as the AI provider; today Standard Scan v2 uses Anthropic. AI models work on a copy of the scan on our servers. For scans agreed to under the explanation that mentions drawn furniture, a second step uses two models from the same provider: one draws some furniture from the photos, the other compares each drawing with the photos. They receive the photos again, cropped around each object, and pictures RunHome makes of the drawings; the wall and floor finishes are chosen the same way, from crops of the walls, floor and ceiling. It can see the photos as uploaded, whole and not blurred (it may see them scaled down, cropped or combined into contact sheets), and images it makes from them. It also gets the depth data, the per-photo camera details listed above, the room's 3D model and its list of elements, the capture dates and the app version. It does <strong>not</strong> receive the room name (it is replaced by "Room"), the device model or system version, the install ID, the LiDAR mesh, the coverage map, the ISO, white balance and brightness settings, the light level, or your consent record. Those stay on RunHome's servers.</li>
+<li><strong>Who processes it:</strong> we store the upload and run the job on AWS in the United States, in isolated containers. The AI provider processes the data through its API under the terms described for cloud refine above: no training on this data, flagged content kept up to 2 years (Anthropic), OpenAI requests up to 30 days. For every Standard Scan v2 job, including scans agreed to under an earlier version of the explanation and jobs we run again, the Anthropic model that Standard Scan v2 uses has one more term: Anthropic keeps the requests (your photos, the other scan data listed above and the model's answers) for at least 30 days so that its automated safety systems can check them for misuse. It then deletes them, unless they were flagged or the law requires it to keep them. Deleting a room or your cloud data does not delete Anthropic's copy sooner. Our team can access a job's files while they are kept, and looks at a job's photos and results only when needed to run that job or fix a problem with it, for example when it fails. We do not use them for any other purpose.</li>
+<li><strong>What you get back:</strong> a refined 3D model of the room, its change log and supporting files, downloaded to your phone. In the refined model some furniture may be drawn by the AI from your photos (it shows appearance, not measurements), and wall and floor finishes may be chosen by the AI from a fixed library of materials. They stay there until you delete the room.</li>
+<li><strong>How long files are kept on our servers:</strong> an upload that never becomes a job (for example, one that is stopped) is normally deleted within 7 days of its upload; an upload that was received complete but expired while waiting for refinement is deleted within 30 days. Uploaded photos and working files are deleted at the latest 30 days after the job ends, and within 45 days if a job never finishes; a few files saved as a job ends may be kept up to 45 days. A list of the changes made, without photos, is kept up to 90 days so the model can be rebuilt without the AI. No file from a cloud refinement job is kept on our servers longer than 90 days. The job record is described under "How long we keep data".</li>
+<li><strong>On your phone:</strong> while an upload is in progress or has stopped, the app keeps the files it sends in its own storage, excluded from backups, until RunHome's server confirms it has received and checked them; then it deletes them. A stopped upload's files are deleted 30 days after it stopped, or sooner when the iPhone or the upload storage runs low on space. You can remove them sooner in the upload details on the Home screen.</li>
+<li><strong>Limits:</strong> while Standard Scan v2 is in testing, the number of refinements per install per day, the number of jobs running at once and the total across all testers are limited. A refinement can be refused or wait when a limit is reached.</li>
+<li><strong>Deletion:</strong> deleting the room on your phone deletes its Standard Scan v2 cloud job, and stops its upload if it is still in progress. Settings → Cloud Refine lists your cloud jobs and lets you delete one or, with "Delete My Cloud Data", every cloud refine and Standard Scan v2 job and file we hold for this install. If your phone is offline, the deletion is sent when it is back online. If you see something private in a refined model, delete the room or the job: that deletes the job's cloud data at once. After a deletion we keep the short job record described under cloud refine for 35 days.</li>
+<li><strong>Before you agree:</strong> leave cloud refinement off if people, documents or screens with private information were in view during the scan. The AI provider will see them.</li>
+</ul>
+<h2>Install registration for cloud features</h2>
+<p>To protect the cloud service from abuse, the app uses Apple's App Attest. When the app starts, it registers this install with our server, before you use any cloud feature. We store a random install ID derived from an App Attest key, the key's public part and a usage counter, a fingerprint of Apple's attestation receipt, the attestation environment, and the dates the install was registered and last seen. Our server sees your IP address with each request and keeps it in service logs for 30 days. We use this only to run and protect the cloud features, including their daily limits. A new installation of the app gets a new install ID. The install record is kept while the cloud features run: "Delete My Cloud Data" marks it as deleted but does not remove it. You can ask us to remove it at ops@baseresearch.co.</p>
+<h2>Enhanced, Gaussian Splatting and Combined scans</h2>
+<p>These scan types build the textured model on our servers, so the scan is uploaded when you finish it. The app asks for your agreement before the first such scan, and you can withdraw it in Settings.</p>
+<ul>
+<li><strong>What is sent:</strong> the camera images taken during the scan, the depth or mesh data and the camera positions, the model the phone makes if you export one, and the scan's technical log. If the app stops during a scan, its crash report, the device model and system version are sent too.</li>
+<li><strong>Who processes it:</strong> we store it on AWS in the United States and process it on our own servers there. It is not sent to AI providers. Our team may look at uploaded scans to fix problems and improve scanning and texturing.</li>
+<li><strong>How long:</strong> we have not set an automatic deletion period for these uploads. They are kept until you ask us to delete them. Deleting the room on the phone does not delete the upload.</li>
+<li><strong>Deletion:</strong> write to ops@baseresearch.co with the date of the scan, and we will delete it.</li>
+</ul>
+<h2>Crash and performance reports</h2>
+<p>If the app stops unexpectedly, or Apple's MetricKit reports a crash, hang or other performance problem, the app uploads a report to our storage on AWS in the United States: the app state and version, the last lines of the app's technical log (which can include room names and details of your scans), the device model and system version, and a random ID for the install (not the cloud install ID) or for the scan. There is no setting to turn these reports off. We use them only to fix problems. We have not set an automatic deletion period for them: they are kept until we delete them, and you can ask us to delete yours at ops@baseresearch.co.</p>
+<h2>TestFlight</h2>
+<p>If you test RunHome through Apple's TestFlight, Apple shares with us the information TestFlight gives developers, under Apple's terms: for example the name and email address you were invited with, the feedback and screenshots you send, and crash reports and usage information such as installs and sessions. Feedback you email to ops@baseresearch.co is kept as long as we need it to handle your message and improve the app.</p>
+<h2>AI damage triage with your own API key (optional)</h2>
+<p>If you enter your own Anthropic API key in Settings, the damage triage chat sends the damage type, its description and location in the room, and your answers directly from your phone to Anthropic under your own Anthropic account and its terms. We do not receive this data. Without a key, triage runs on the phone.</p>
+<h2>Team-only tools</h2>
+<p>Research Mode and graph sync are tools for the RunHome team and are off unless set up in Settings.</p>
+<ul>
+<li><strong>Research Mode</strong> uploads your scans, damage photos and videos to our research storage on AWS in the United States, together with the name you enter, your device model and system version, and a random user ID, only after you turn it on and agree in Settings. These uploads are kept until you ask us to delete them at ops@baseresearch.co.</li>
+<li><strong>Graph sync</strong> sends room details and damage report details to a Neo4j database whose address and login you enter. It goes only to that database, over the connection type of the address you enter, which may not be encrypted.</li>
+</ul>
+<h2>Who we share data with</h2>
+<p>We share data only with the service providers named in this policy, acting for us: AWS (storage and computing), and Anthropic or OpenAI (cloud refine and Standard Scan v2 cloud refinement only). Each of these providers processes the data only to provide its service to us, under terms that require it to protect the data at least as well as this policy describes; the retention and safety checks by the AI providers described under cloud refine and Standard Scan v2 cloud refinement still apply. Apple provides App Attest and TestFlight under its own terms. We may disclose data if the law requires it. We do not sell personal data or share it for advertising.</p>
+<h2>How long we keep data</h2>
+<ul>
+<li><strong>On your phone:</strong> until you delete the room or the app.</li>
+<li><strong>Cloud refine and Standard Scan v2 files:</strong> as described in those sections; never longer than 90 days.</li>
+<li><strong>Job records:</strong> a record of each cloud job (job and install IDs, an internal room ID but not the room name, dates, status, scan type, the AI provider and model used, cost, any message shown to you, and any rating and note) is kept until you delete the room, delete the job in Settings → Cloud Refine, or use "Delete My Cloud Data". It is then reduced to the short record described under cloud refine, which is kept for 35 days. We have not set an automatic deletion period for job records that are not deleted this way: if you delete the app without deleting your cloud data first, they stay until you ask us to delete them.</li>
+<li><strong>Install record:</strong> as described under "Install registration for cloud features".</li>
+<li><strong>Database backups:</strong> our database backups can hold a deleted record for up to 35 days more.</li>
+<li><strong>Service logs:</strong> logs of the cloud refine service, which also handles install registration, are kept 30 days. Logs of the services that receive Enhanced, Gaussian Splatting, Combined and Research Mode uploads have no automatic deletion period yet: they are kept until we delete them.</li>
+<li><strong>Enhanced, Gaussian Splatting and Combined uploads, Research Mode uploads, and crash and performance reports:</strong> until you ask us to delete them, or until we delete them.</li>
+<li><strong>AI providers:</strong> under their terms, as described under cloud refine and Standard Scan v2 cloud refinement.</li>
+<li>Automatic deletion by AWS can take a few days after the dates above.</li>
+</ul>
+<h2>Security</h2>
+<p>Data the app sends to RunHome and to the AI providers goes over encrypted connections and is stored encrypted on AWS. The exception is Graph sync, which uses the connection type of the database address you enter. Cloud refine and Standard Scan v2 uploads are encrypted with a dedicated key used only for cloud refine data; access to them is limited to the cloud refine service and authorised RunHome team members. Their jobs run in isolated containers without general internet access.</p>
+<h2>International transfers</h2>
+<p>Our cloud service runs on AWS in the United States, and the AI providers may process data in the United States or other countries under their terms. If you use RunHome from outside the United States, the data the cloud features send is transferred to and processed in the United States, where data protection law may differ from the law where you live. The explanations you agree to before a scan is uploaded say where it is processed.</p>
+<h2>Children</h2>
+<p>RunHome is not directed at children under 13, and we do not knowingly collect their data. If you are younger than the age at which you can agree to the use of your data where you live (up to 16 in some countries), do not use the cloud features. If you think a child has sent us data, write to ops@baseresearch.co and we will delete it.</p>
+<h2>Your choices and rights</h2>
+<p>You can leave cloud refine and Standard Scan v2 cloud refinement off, decline the upload of Enhanced, Gaussian Splatting and Combined scans, withdraw that agreement in Settings, and delete cloud refine data (Standard Scan v2 included) by deleting a room or in Settings → Cloud Refine.</p>
+<p>Wherever you live, you can ask us to tell you what data we hold about you and give you a copy, to correct it, or to delete it, by writing to ops@baseresearch.co. If you are in the European Union, the European Economic Area or the United Kingdom, you also have the right to restrict or object to our use of your data, to receive data you gave us in a portable format, to withdraw your agreement at any time (this does not affect what was done before), and to complain to your local data protection authority. Because RunHome has no accounts, we may ask for details that help us find your data, such as the dates of your scans. We answer within one month.</p>
+<p>Under EU and UK data protection law, we rely on your agreement for cloud refine, Standard Scan v2 cloud refinement, Enhanced, Gaussian Splatting and Combined scan uploads and Research Mode. We rely on our legitimate interest in running a secure and working service for the install registration, service logs, crash and performance reports, the short records kept after a deletion for usage limits and costs, and the TestFlight information and feedback we use to test and improve the app. Where the law requires us to keep or disclose data, we rely on that legal obligation.</p>
+<h2>Changes to this policy</h2>
+<p>We will update this page and the date above when this policy changes, and ask for your agreement again in the app when a change affects what a feature sends.</p>
+<h2>Contact</h2>
+<p>Base Research Co. Email: ops@baseresearch.co. We handle all privacy requests, including requests to access or delete your data, at this address.</p>
+</main>
+</body>
+</html>
